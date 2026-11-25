@@ -99,30 +99,30 @@ if [ "$DO_CI" -eq 1 ]; then
   echo "==> [$STEP] clippy across all 4 feature configs (-D warnings)"; STEP=$((STEP+1))
   for cfg in "--no-default-features" "--features rand" "--features net" "--all-features"; do
     echo "    clippy $cfg"
-    cargo clippy "${OFFLINE[@]}" --workspace --all-targets $cfg -- -D warnings
+    cargo clippy "${OFFLINE[@]}" --locked --workspace --all-targets $cfg -- -D warnings
   done
 fi
 
 if [ "$BUILD_ONLY" -eq 0 ]; then
   echo "==> [$STEP] test suite (--all-features)"; STEP=$((STEP+1))
-  cargo test "${OFFLINE[@]}" --workspace --all-features
+  cargo test "${OFFLINE[@]}" --locked --workspace --all-features
 fi
 
-echo "==> [$STEP] zero-dependency assertion (--no-default-features)"; STEP=$((STEP+1))
-for crate in crawlcore torrentds onioncrawler websearch suitedash gitweb; do
-  deps="$(cargo tree "${OFFLINE[@]}" -p "$crate" --no-default-features --prefix none 2>/dev/null \
-          | grep -vE "^(crawlcore|torrentds|onioncrawler|websearch|suitedash|gitweb)( |$)" | sort -u || true)"
+echo "==> [$STEP] zero-dependency assertion (default features)"; STEP=$((STEP+1))
+for crate in astrx crawlcore torrentds onioncrawler websearch suitedash gitweb; do
+  tree="$(cargo tree "${OFFLINE[@]}" --locked -p "$crate" --edges normal --prefix none)"
+  deps="$(awk '$1 !~ /^(astrx|crawlcore|torrentds|onioncrawler|websearch|suitedash|gitweb)$/ {print $1}' <<<"$tree" | sort -u)"
   if [ -n "$deps" ]; then
-    echo "    WARN: $crate pulled third-party deps with default features:" >&2
+    echo "error: $crate pulled third-party dependencies with default features:" >&2
     echo "$deps" | sed 's/^/      /' >&2
-  else
-    echo "    $crate: zero third-party deps by default ✓"
+    exit 1
   fi
+  echo "    $crate: zero third-party deps by default ✓"
 done
 
 echo ""
 echo "==> release build (all features)"
-cargo build "${OFFLINE[@]}" --workspace --all-features --release
+cargo build "${OFFLINE[@]}" --locked --workspace --all-features --release
 
 echo ""
 echo "All checks passed. Binaries are under target/release/."
