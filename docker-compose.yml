@@ -142,8 +142,9 @@ services:
     command:
       - run
       - web-crawl=websearch crawl --db /data/web/web.db --seeds /data/web/seeds.txt --broad
-      # UDP to the global DHT.
-      - dht-index=torrentds index --db /data/torrent/torrentds.db
+      # UDP to the global DHT. --host: the harvester binds 127.0.0.1 unless
+      # told otherwise, and a loopback socket cannot send to the internet.
+      - dht-index=torrentds index --db /data/torrent/torrentds.db --host 0.0.0.0
     volumes:
       - websearch-data:/data/web
       - torrentds-data:/data/torrent

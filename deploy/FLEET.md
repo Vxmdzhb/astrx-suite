@@ -74,14 +74,16 @@ to a single serving node.
 The DHT harvester is a single writer against one store. Scale vertically:
 
 ```sh
-torrentds index  --db /data/torrentds.db --concurrency 64
+torrentds index  --db /data/torrentds.db --host 0.0.0.0 --concurrency 64
 torrentds search --db /data/torrentds.db --host 0.0.0.0 --port 8804
 torrentds tracker --db /data/torrentds.db --host 0.0.0.0 --http-port 8805
 ```
 
-Run the harvester and the search UI as separate containers against the same
-volume (the compose file already does this), so a harvest pause never takes the
-UI down.
+The harvester needs `--host`: it binds 127.0.0.1 by default, and Linux will
+not send from a loopback address to the internet, so a harvester left on the
+default never reaches the DHT and its index stays empty. Run the harvester and
+the search UI as separate containers against the same volume (the compose file
+already does this), so a harvest pause never takes the UI down.
 
 ## 4. gitweb + suitedash
 
