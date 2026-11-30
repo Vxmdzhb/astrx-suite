@@ -48,7 +48,7 @@ dependencies = [
 [[package]]
 name = "gitweb"
 version = "0.1.0"
-source = "git+https://github.com/Vxmdzhb/gitweb?branch=main#63812f05ce5671cc28c933142e6de0785273b0de"
+source = "git+https://github.com/Vxmdzhb/gitweb?branch=main#38cfeff978a19b30d7a4bf7a42a85bbe49730f84"
 dependencies = [
  "crawlcore",
  "getrandom",
