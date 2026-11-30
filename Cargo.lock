@@ -48,7 +48,7 @@ dependencies = [
 [[package]]
 name = "gitweb"
 version = "0.1.0"
-source = "git+https://github.com/Vxmdzhb/gitweb?branch=main#68e9b15b3c74024d8c362e99ba24b26de4901380"
+source = "git+https://github.com/Vxmdzhb/gitweb?branch=main#63812f05ce5671cc28c933142e6de0785273b0de"
 dependencies = [
  "crawlcore",
  "getrandom",
@@ -188,7 +188,7 @@ checksum = "ccf3ec651a847eb01de73ccad15eb7d99f80485de043efb2f370cd654f4ea44b"
 [[package]]
 name = "websearch"
 version = "0.1.0"
-source = "git+https://github.com/Vxmdzhb/websearch?branch=main#9c1ffaa675ca0d5495bdf70c395c87bd6a3207c9"
+source = "git+https://github.com/Vxmdzhb/websearch?branch=main#60a1a267e5fb432f94eb69e464bd99ac58640f1e"
 dependencies = [
  "crawlcore",
  "getrandom",
