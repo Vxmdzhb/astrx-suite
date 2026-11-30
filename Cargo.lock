@@ -29,7 +29,7 @@ checksum = "9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801"
 [[package]]
 name = "crawlcore"
 version = "0.1.0"
-source = "git+https://github.com/Vxmdzhb/crawlcore?branch=main#dedf6b6c899069bf0fee5c9cad1254a36245f222"
+source = "git+https://github.com/Vxmdzhb/crawlcore?branch=main#0a0ca9e96532eba0bd0f77820e1f0ccc4dfb757b"
 dependencies = [
  "tokio",
 ]
@@ -48,7 +48,7 @@ dependencies = [
 [[package]]
 name = "gitweb"
 version = "0.1.0"
-source = "git+https://github.com/Vxmdzhb/gitweb?branch=main#38cfeff978a19b30d7a4bf7a42a85bbe49730f84"
+source = "git+https://github.com/Vxmdzhb/gitweb?branch=main#d6c63fd860967050245aca5d36e5ffee3575c998"
 dependencies = [
  "crawlcore",
  "getrandom",
@@ -75,7 +75,7 @@ dependencies = [
 [[package]]
 name = "onioncrawler"
 version = "0.1.0"
-source = "git+https://github.com/Vxmdzhb/onioncrawler?branch=main#bdd3db44312989f56159150ece4de8e73f378de5"
+source = "git+https://github.com/Vxmdzhb/onioncrawler?branch=main#a6c7ce4bcd37bf52c89d04ac2c706c4dadb1e4e2"
 dependencies = [
  "crawlcore",
  "getrandom",
@@ -188,7 +188,7 @@ checksum = "ccf3ec651a847eb01de73ccad15eb7d99f80485de043efb2f370cd654f4ea44b"
 [[package]]
 name = "websearch"
 version = "0.1.0"
-source = "git+https://github.com/Vxmdzhb/websearch?branch=main#60a1a267e5fb432f94eb69e464bd99ac58640f1e"
+source = "git+https://github.com/Vxmdzhb/websearch?branch=main#127bb874d7f1222936ad5f505694a2b593e70512"
 dependencies = [
  "crawlcore",
  "getrandom",
