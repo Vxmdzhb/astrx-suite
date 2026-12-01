@@ -48,7 +48,7 @@ dependencies = [
 [[package]]
 name = "gitweb"
 version = "0.1.0"
-source = "git+https://github.com/Vxmdzhb/gitweb?branch=main#d6c63fd860967050245aca5d36e5ffee3575c998"
+source = "git+https://github.com/Vxmdzhb/gitweb?branch=main#f99f754012c4824432e4e901a6553631581f6163"
 dependencies = [
  "crawlcore",
  "getrandom",
@@ -166,7 +166,7 @@ dependencies = [
 [[package]]
 name = "torrentds"
 version = "0.1.0"
-source = "git+https://github.com/Vxmdzhb/torrentds?branch=main#033147b4609b0fb8d43b9dd7f87d2aa2744e3f5f"
+source = "git+https://github.com/Vxmdzhb/torrentds?branch=main#a413c51d584adf828734cd3974ebd4a3526fb542"
 dependencies = [
  "crawlcore",
  "getrandom",
@@ -188,7 +188,7 @@ checksum = "ccf3ec651a847eb01de73ccad15eb7d99f80485de043efb2f370cd654f4ea44b"
 [[package]]
 name = "websearch"
 version = "0.1.0"
-source = "git+https://github.com/Vxmdzhb/websearch?branch=main#127bb874d7f1222936ad5f505694a2b593e70512"
+source = "git+https://github.com/Vxmdzhb/websearch?branch=main#4836e40247c4a1ef2145908259fae0a85f411b30"
 dependencies = [
  "crawlcore",
  "getrandom",
