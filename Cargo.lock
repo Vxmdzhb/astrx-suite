@@ -75,7 +75,7 @@ dependencies = [
 [[package]]
 name = "onioncrawler"
 version = "0.1.0"
-source = "git+https://github.com/Vxmdzhb/onioncrawler?branch=main#a6c7ce4bcd37bf52c89d04ac2c706c4dadb1e4e2"
+source = "git+https://github.com/Vxmdzhb/onioncrawler?branch=main#8d113aae6af17509a751b257e0a96cf2078cdfdf"
 dependencies = [
  "crawlcore",
  "getrandom",
