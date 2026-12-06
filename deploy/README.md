@@ -126,4 +126,6 @@ path. A crawler/indexer holds an exclusive writer lease; administrative writes
 return 503 while it is busy. Search readers adopt valid published changes on the
 next request, including segmented web indexes. Torrent blocklist writes persist
 before acknowledgement. See [operations](../../docs/OPERATIONS.md) for backup,
-crash-window and filesystem assumptions. The web fetcher remains HTTP-only.
+crash-window and filesystem assumptions. The web crawler fetches HTTPS through
+the system's curl (`--curl PATH` or `WEBSEARCH_CURL`); without one it fetches
+HTTP only.
