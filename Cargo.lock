@@ -188,7 +188,7 @@ checksum = "ccf3ec651a847eb01de73ccad15eb7d99f80485de043efb2f370cd654f4ea44b"
 [[package]]
 name = "websearch"
 version = "0.1.0"
-source = "git+https://github.com/Vxmdzhb/websearch?branch=main#d2a49695f9d1b7e82445412944ce8b958ea53957"
+source = "git+https://github.com/Vxmdzhb/websearch?branch=main#00a22dbc1226fec6489fef5952c140b5b14512a4"
 dependencies = [
  "crawlcore",
  "getrandom",
