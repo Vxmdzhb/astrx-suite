@@ -75,7 +75,7 @@ dependencies = [
 [[package]]
 name = "onioncrawler"
 version = "0.1.0"
-source = "git+https://github.com/Vxmdzhb/onioncrawler?branch=main#8d113aae6af17509a751b257e0a96cf2078cdfdf"
+source = "git+https://github.com/Vxmdzhb/onioncrawler?branch=main#31a7f8b1a5ba99dc89e42bc7b2cb2073c862f777"
 dependencies = [
  "crawlcore",
  "getrandom",
@@ -166,7 +166,7 @@ dependencies = [
 [[package]]
 name = "torrentds"
 version = "0.1.0"
-source = "git+https://github.com/Vxmdzhb/torrentds?branch=main#a413c51d584adf828734cd3974ebd4a3526fb542"
+source = "git+https://github.com/Vxmdzhb/torrentds?branch=main#7d621db62e5aea1bd2791700be38690e1e60a163"
 dependencies = [
  "crawlcore",
  "getrandom",
@@ -188,7 +188,7 @@ checksum = "ccf3ec651a847eb01de73ccad15eb7d99f80485de043efb2f370cd654f4ea44b"
 [[package]]
 name = "websearch"
 version = "0.1.0"
-source = "git+https://github.com/Vxmdzhb/websearch?branch=main#e2cfbc13dae588258d17d126d7e2fd01ced5a3e1"
+source = "git+https://github.com/Vxmdzhb/websearch?branch=main#71d53f382c808237bc1b358647ac61fc24fcf2df"
 dependencies = [
  "crawlcore",
  "getrandom",
