@@ -75,7 +75,7 @@ dependencies = [
 [[package]]
 name = "onioncrawler"
 version = "0.1.0"
-source = "git+https://github.com/Vxmdzhb/onioncrawler?branch=main#a71d03c179796eadad95c9985e82c64660f619f3"
+source = "git+https://github.com/Vxmdzhb/onioncrawler?branch=main#6d384309ad00e240dbc1fd3b290386af98920ab4"
 dependencies = [
  "crawlcore",
  "getrandom",
@@ -188,7 +188,7 @@ checksum = "ccf3ec651a847eb01de73ccad15eb7d99f80485de043efb2f370cd654f4ea44b"
 [[package]]
 name = "websearch"
 version = "0.1.0"
-source = "git+https://github.com/Vxmdzhb/websearch?branch=main#00a22dbc1226fec6489fef5952c140b5b14512a4"
+source = "git+https://github.com/Vxmdzhb/websearch?branch=main#27585619a45c3425e1ce8b91fe579935bdef3c3e"
 dependencies = [
  "crawlcore",
  "getrandom",
